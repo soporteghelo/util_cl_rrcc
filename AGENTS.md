@@ -19,7 +19,6 @@ See [README.md](README.md) and [package.json](package.json) for the authoritativ
 - [tests/](tests/): Node test suite for the underlying business logic.
 - [apps-script/Code.gs](apps-script/Code.gs): alternate backend that can be used instead of the Google service account flow.
 - [scripts/](scripts/): maintenance scripts, including Excel migration helpers.
-- [escritorio/](escritorio/): older Python desktop scripts.
 
 ## Repo-specific conventions
 

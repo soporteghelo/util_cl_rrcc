@@ -58,8 +58,7 @@ idioma español desde jsDelivr la primera vez que se usa).
 │   ├── migrar-excel.js   coteja el .xlsx contra la hoja y sube las fotos que falten
 │   └── _lib/xlsx.js      lector de .xlsx por entradas sueltas
 ├── tests/estados.test.js `npm test`
-├── dev-server.js         emula Vercel en local
-└── escritorio/           versión antigua en Python
+└── dev-server.js         emula Vercel en local
 ```
 
 > `shared/` existe porque las reglas de negocio tienen que correr **igual** en
@@ -525,16 +524,3 @@ en Settings → Deployment Protection antes de usarla con datos reales.
   real (qué riesgos exige cada cargo) todavía no existe en ningún archivo. Sin
   ella, el alta de personal nuevo funciona igual, pero hay que marcar las "A" a
   mano en el formulario.
-
----
-
-## Versión de escritorio (`escritorio/`)
-
-App en Python + tkinter, sin dependencias. Descarga de JOMISER y de
-EIN/WebNexa, con la estructura antigua (`<DNI>/JOMISER/`, `<DNI>/EIN/` y
-`resumen.txt`).
-
-```
-escritorio\EJECUTAR.bat                                          # ventana
-python escritorio\descargar_certificados.py 71481337 "D:\Certif" # consola
-```

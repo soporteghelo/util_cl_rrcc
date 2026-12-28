@@ -1,6 +1,6 @@
 /**
  * Fuente EIN / WebNexa (ASP.NET WebForms + SAP Crystal Reports).
- * Puerto de escritorio/descargar_certificados.py (clase ClienteEin) a Node,
+ * Puerto a Node de la antigua version de escritorio en Python (ya retirada),
  * adaptado a dos funciones serverless sin estado compartido: buscar() hace
  * login + busqueda y le pasa al navegador un payload opaco (datosDescarga)
  * con la cookie de sesion, para que descargar() no tenga que loguear de
