@@ -15,6 +15,7 @@ import { desdeTexto, normalizarDni, normalizarLista } from "./lib/dni.js";
 import { extraerDocumentos } from "./lib/excel.js";
 import { buscar, descargar, sheets, idSpreadsheet } from "./lib/api.js";
 import { precargar } from "./lib/datos.js";
+import { montarIntro } from "./lib/intro.js";
 import {
   EscritorCarpeta,
   descargarZip,
@@ -738,6 +739,8 @@ el.carpeta.addEventListener("click", async () => {
 /* ------------------------------------------------------------------ */
 
 (function arrancar() {
+  montarIntro();
+
   const lineas = [
     "AESA_RRCC v3.0",
     "fuentes: aula.jomiser.com · EIN/WebNexa · Drive",
